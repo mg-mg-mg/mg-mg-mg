@@ -28,14 +28,7 @@ My field guide for developers shipping software with coding agents.
 
 **Start with:** [Define a task](https://github.com/mg-mg-mg/ai-development-lessons/blob/HEAD/docs/issues-and-delivery.md) · [Verify a change](https://github.com/mg-mg-mg/ai-development-lessons/blob/HEAD/docs/verification-and-review.md) · [Operate and recover](https://github.com/mg-mg-mg/ai-development-lessons/blob/HEAD/docs/reliability-and-operations.md)
 
-<details>
-<summary>See the workflow from issue to verified deployment</summary>
-
-<a href="https://github.com/mg-mg-mg/ai-development-lessons"><img src="assets/delivery.svg" width="840" alt="Delivery process: issue, implementation, checks, independent review, merge, and deploy verification. Requested changes return to implementation for another round of checks and review."></a>
-
-</details>
-
-## Selected open-source fixes
+## Open-source contributions
 
 ![Merged upstream](assets/badge-merged.svg)
 
