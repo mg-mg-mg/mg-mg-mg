@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="180" viewBox="0 0 840 180" role="img" aria-labelledby="title description">
+  <title id="title">From issue to verified deployment</title>
+  <desc id="description">Issue, implementation, checks, independent review, merge, then deploy verification. If the reviewer requests changes, go back to implementation and repeat the checks and review.</desc>
+  <style>
+    :root{--paper:#f4f7ff;--ink:#121f38;--muted:#445573;--line:#c7d4e9;--accent:#163993;--tint:#e4ecfa}
+    @media(prefers-color-scheme:dark){:root{--paper:#121d37;--ink:#f2f5ff;--muted:#becbe3;--line:#435579;--accent:#c0d2ff;--tint:#233555}}
+    text{font-family:system-ui,sans-serif;fill:var(--ink)}
+  </style>
+  <defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0 7 3.5 0 7Z" fill="var(--muted)"/></marker></defs>
+  <rect x=".5" y=".5" width="839" height="179" rx="14" fill="var(--paper)" stroke="var(--line)"/>
+  <text x="22" y="32" font-size="20" font-weight="700">From issue to verified deployment</text>
+  <g fill="none" stroke="var(--muted)" stroke-width="1.5" marker-end="url(#arrow)">
+    <path d="M115 85h19"/><path d="M269 85h21"/><path d="M393 85h19"/><path d="M547 85h19"/><path d="M661 85h19"/>
+    <path d="M480 111v27H204v-25" stroke-dasharray="5 4"/>
+  </g>
+  <g fill="var(--paper)" stroke="var(--line)">
+    <rect x="22" y="60" width="91" height="50" rx="7"/><rect x="137" y="60" width="131" height="50" rx="7"/>
+    <rect x="293" y="60" width="99" height="50" rx="7"/><rect x="415" y="60" width="131" height="50" rx="7" fill="var(--tint)" stroke="var(--accent)"/>
+    <rect x="569" y="60" width="91" height="50" rx="7"/><rect x="683" y="60" width="134" height="50" rx="7"/>
+  </g>
+  <g text-anchor="middle" font-size="16" font-weight="650">
+    <text x="67" y="91">Issue</text><text x="202" y="91">Implementation</text><text x="343" y="91">Checks</text>
+    <text x="480" y="81">Independent<tspan x="480" dy="18">review</tspan></text>
+    <text x="614" y="91">Merge</text><text x="750" y="81">Deploy<tspan x="750" dy="18">verification</tspan></text>
+  </g>
+  <text x="342" y="159" text-anchor="middle" font-size="14" style="fill:var(--muted)">Changes requested: rework, check, and review</text>
+</svg>

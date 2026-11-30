@@ -1,75 +1,100 @@
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/banner-dark-mobile.svg">
-  <source media="(max-width: 600px)" srcset="assets/banner-light-mobile.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img alt="Mingyun Chae — Founder of TriAstra. Senior Full-Stack Engineer | AI & Platforms. Peak of 123 AI agents running at once and about 60 on average over the last 7 days (omp coding agents and sub-agents plus Aside browser agents). 776 TriAstra PRs merged in the 7 days ending October 18, 2026. 7 open-source fixes merged upstream, 4 hackathon first places, and US and Korean patent registrations. Snapshot: October 18, 2026." src="assets/banner-light.svg" width="100%">
+  <source media="(prefers-reduced-motion: no-preference) and (prefers-color-scheme: dark)" srcset="assets/profile-intro-dark.gif">
+  <source media="(prefers-reduced-motion: no-preference) and (prefers-color-scheme: light)" srcset="assets/profile-intro-light.gif">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile-intro-dark.svg">
+  <img src="assets/profile-intro-light.svg" alt="Portrait of Mingyun Chae" width="100%">
 </picture>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/mg-chae/"><img alt="LinkedIn: mg-chae" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-  <a href="mailto:coalsrbs7@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
-  <a href="https://mg-mg-mg.github.io/agentic-engineering/"><img alt="Engineering case study" src="https://img.shields.io/badge/Case_study-24292F?style=for-the-badge&logo=github&logoColor=white"></a>
-  <a href="https://triastra.ai"><img alt="TriAstra" src="https://img.shields.io/badge/TriAstra-5B4BDB?style=for-the-badge"></a>
-  <br>
-  <img alt="Open to remote opportunities and relocation" src="https://img.shields.io/badge/Open_to-remote_%26_relocation-2EA44F?style=flat-square">
-  <img alt="Based in Seoul, South Korea" src="https://img.shields.io/badge/Based_in-Seoul%2C_KR-6E7781?style=flat-square">
-</p>
+# Mingyun Chae
 
-<p align="center">
-  <img alt="Building TriAstra solo with an AI agent team. Making the tools behind AI agents reliable. Incidents become automated guardrails." src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=900&color=8B7CF6&center=true&vCenter=true&width=900&lines=Building+TriAstra+solo+with+an+AI+agent+team;Making+the+tools+behind+AI+agents+reliable;Incidents+become+automated+guardrails">
-</p>
+Senior full-stack engineer and tech lead based in Seoul, South Korea. I build and run TriAstra as a solo developer and contribute fixes to the tools I use. Open to remote work and relocation.
 
-**[AI Development Lessons →](https://github.com/mg-mg-mg/ai-development-lessons)** — a practical guide to building and shipping software with AI agents, from issue contracts and verification to safe operations.
+<a href="https://github.com/mg-mg-mg/ai-development-lessons"><img src="assets/badge-lessons.svg" width="191" height="34" alt="AI Development Lessons"></a>
+<a href="https://triastra.ai"><img src="assets/badge-triastra.svg" width="126" height="34" alt="Visit TriAstra"></a>
+<a href="https://www.linkedin.com/in/mg-chae/"><img src="assets/badge-linkedin.svg" width="92" height="34" alt="LinkedIn"></a>
 
-### Building
+[Email](mailto:coalsrbs7@gmail.com) · [Open-source fixes](#selected-open-source-fixes) · [Experience](#engineering-leadership-and-recognition)
 
-**[TriAstra](https://triastra.ai)** — a multilingual product I build and operate as a solo engineer with an AI agent team: Rust services, web and mobile clients, and a ChatGPT integration.
+## TriAstra
 
-<div align="center">
+TriAstra compares independently calculated Western, Vedic, and Korean Saju charts. Astra, its AI adviser, answers questions using the charts saved in each user's profile.
 
-| Peak AI agents at once (7-day avg) | Registered users | Languages | Rust server-library tests (Oct 2026) | Merged PRs (7 days · 30 days) |
-| :---: | :---: | :---: | :---: | :---: |
-| **123** (~60) | **2,300+** | **7** | **3,635** | **776 · 1,051** |
+**2,400+ registered users** as of December 2026. The first 2,000 signed up without paid marketing.
 
-</div>
+**Built solo:** Rust for the chart engine and backend, TypeScript for the web app and interactive charts, and Flutter for the iOS and Android apps. The mobile apps are not currently available.
 
-<sub>AI agents: omp coding agents and their sub-agents plus Aside browser agents, counted from session logs in 5-minute samples (peak October 15, 2026, 07:30 KST, of which omp agents alone: 116; average over the 7 days to October 18). Open session intervals can overstate active execution, and the counts include work beyond TriAstra. Merged PRs: product repository, counted October 18, 2026, all authors including bots. User and Rust server-library test figures are October 15–17, 2026 snapshots.</sub>
+[Open the web app](https://app.triastra.ai/home) · [Use TriAstra in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_699eac35bfd481919778eb627e41f5e1?q=triastra)
 
-[How the agent team works →](https://mg-mg-mg.github.io/agentic-engineering/)
+<details>
+<summary>7 supported languages</summary>
 
-### Reliability log
+English, Korean, Japanese, Hindi, Spanish, French, and German.
 
-| Incident | Guardrail |
-| --- | --- |
-| A release-path change merged before its required verification evidence was recorded | Recorded the miss without backdating, completed the evidence afterwards, and made the merge tool refuse release-path changes without it |
-| Independent review reproduced cleanup races that could delete a replaced file | Fixed before merge with atomic quarantine rename and identity/content verification |
-| Production build sizing | Budgeted 32 GB; measured a sampled 14.7 GB peak RSS and zero swap during one build, not a universal capacity guarantee |
-| A test fixture most likely inherited a Git hook's `GIT_*` environment and flipped `core.bare` in the shared repository | Fixed with isolated Git environments; the same bug class is proposed upstream in [Flutter #194429](https://github.com/flutter/flutter/pull/194429) (open) |
+</details>
 
-<sub>Private-operation accounts, not publicly reproducible incident records. [Methods, limits and current practice →](https://mg-mg-mg.github.io/agentic-engineering/)</sub>
+## AI Development Lessons
 
-### Open source
+I wrote [AI Development Lessons](https://github.com/mg-mg-mg/ai-development-lessons) for developers who use coding agents. It explains how I scope tasks, check changes, and verify a deployment.
 
-Fixes and reproducible reports from real coding-agent work and upstream investigations.
+**Start with:** [Define a task](https://github.com/mg-mg-mg/ai-development-lessons/blob/HEAD/docs/issues-and-delivery.md) · [Verify a change](https://github.com/mg-mg-mg/ai-development-lessons/blob/HEAD/docs/verification-and-review.md) · [Operate and recover](https://github.com/mg-mg-mg/ai-development-lessons/blob/HEAD/docs/reliability-and-operations.md)
 
-Historical snapshot, October 21, 2026 (UTC): **7 merged PRs** across [oh-my-pi](https://github.com/can1357/oh-my-pi) and [jcode](https://github.com/1jehuang/jcode), including shell execution, agent coordination and Korean IME input; **6 open PRs** across those projects, OpenTelemetry Rust, ts-rs and Flutter. The table includes later updates; follow links for current status.
+<details>
+<summary>See the workflow from issue to verified deployment</summary>
 
-**Also landed outside PR merges:** The jcode maintainer integrated three more of my changes into `master` with my authorship preserved: [Korean-input shortcuts](https://github.com/1jehuang/jcode/commit/a90e9b08241db8af9f301aa463c3b797305222fc), [quoted-heredoc parsing](https://github.com/1jehuang/jcode/commit/dea8a4ad0dd28d4f02dbf59142eda8ec00c83e65) and [OpenAI transport cancellation](https://github.com/1jehuang/jcode/commit/6a67632543cab77029536b9a0441c71cecbb27ff). Their PRs were closed without merge; these are not additional GitHub-merged PRs.
+<a href="https://github.com/mg-mg-mg/ai-development-lessons"><img src="assets/delivery.svg" width="840" alt="Delivery process: issue, implementation, checks, independent review, merge, and deploy verification. Requested changes return to implementation for another round of checks and review."></a>
 
+</details>
 
-| Project | Contribution | Status |
-| --- | --- | :---: |
-| [oh-my-pi](https://github.com/can1357/oh-my-pi)<br>![stars](https://img.shields.io/github/stars/can1357/oh-my-pi?style=flat-square&logo=github&label=%E2%98%85&color=30363D&cacheSeconds=21600) | Agent replies sent over messaging are acknowledged instead of reported as “no output.” | [![Merged](https://img.shields.io/badge/merged-8250DF?style=flat-square&logo=github&logoColor=white)](https://github.com/can1357/oh-my-pi/pull/15834) |
-| [jcode](https://github.com/1jehuang/jcode)<br>![stars](https://img.shields.io/github/stars/1jehuang/jcode?style=flat-square&logo=github&label=%E2%98%85&color=30363D&cacheSeconds=21600) | Contiguous typing, including Korean IME input, undoes in one step. | [![Merged](https://img.shields.io/badge/merged-8250DF?style=flat-square&logo=github&logoColor=white)](https://github.com/1jehuang/jcode/pull/1714) |
-| [ts-rs](https://github.com/Aleph-Alpha/ts-rs)<br>![stars](https://img.shields.io/github/stars/Aleph-Alpha/ts-rs?style=flat-square&logo=github&label=%E2%98%85&color=30363D&cacheSeconds=21600) | Added regression coverage for shared enum exports in both orders. | [![Merged](https://img.shields.io/badge/merged-8250DF?style=flat-square&logo=github&logoColor=white)](https://github.com/Aleph-Alpha/ts-rs/pull/508) |
-| [OpenTelemetry Rust](https://github.com/open-telemetry/opentelemetry-rust)<br>![stars](https://img.shields.io/github/stars/open-telemetry/opentelemetry-rust?style=flat-square&logo=github&label=%E2%98%85&color=30363D&cacheSeconds=21600) | Preserve the first failed span or log export while draining the remaining batches during a flush. | [![Merged](https://img.shields.io/badge/merged-8250DF?style=flat-square&logo=github&logoColor=white)](https://github.com/open-telemetry/opentelemetry-rust/pull/3791) |
-| [Flutter](https://github.com/flutter/flutter)<br>![stars](https://img.shields.io/github/stars/flutter/flutter?style=flat-square&logo=github&label=%E2%98%85&color=30363D&cacheSeconds=21600) | Keep Flutter SDK Git queries from inheriting a Git hook’s repository environment. | [![Open](https://img.shields.io/badge/open-1F883D?style=flat-square&logo=github&logoColor=white)](https://github.com/flutter/flutter/pull/194429) |
+## Selected open-source fixes
 
-**Reports that became fixes:** [Three CodeGraph Rust/Dart reports](CONTRIBUTIONS.md#problem-reports-and-proposals) led to maintainer-authored fixes on `main`. A containing release is still pending (checked October 18, 2026).
+![Merged](assets/badge-merged.svg) All four changes below were merged upstream.
 
-[All contributions →](CONTRIBUTIONS.md)
+- **OpenTelemetry Rust** · [PR #3791](https://github.com/open-telemetry/opentelemetry-rust/pull/3791)  
+  A flush keeps the first export error and still processes the remaining batches.
+- **oh-my-pi** · [PR #15834](https://github.com/can1357/oh-my-pi/pull/15834)  
+  An agent reply sent over messaging no longer reports “no output.”
+- **jcode** · [PR #1714](https://github.com/1jehuang/jcode/pull/1714)  
+  Continuous typing, including Korean IME input, can be undone in one step.
+- **ts-rs** · [PR #508](https://github.com/Aleph-Alpha/ts-rs/pull/508)  
+  Regression tests cover both export orders for shared enums.
 
-### Stack
+[Full contribution history and issue reports](https://github.com/mg-mg-mg/mg-mg-mg/blob/HEAD/CONTRIBUTIONS.md)
+
+### GitHub activity
+
+<a href="https://github.com/mg-mg-mg#js-contribution-activity"><img src="assets/github-activity.svg" width="620" alt="View the GitHub contribution graph. Snapshot through November 30, 2026: 30,793 total contributions and a 103-day longest streak."></a>
+
+## Engineering leadership and recognition
+
+### Products and teams
+
+- **Hyperconnect / Azar:** I led a backend unit and built reporting and moderation tools. Azar had **540M+ cumulative downloads** as of February 2021.
+- **NBT / Adrun:** I led development of the ad platform, which handled **30M+ requests per day**.
+- **Sports platform:** I co-founded the company, led **15+ engineers**, built most of the backend, and owned architecture and deployment infrastructure.
+- **Blockchain gaming:** I led engineering on a **13-person team** and built the TypeScript backend with NestJS.
+- **Identity verification:** As tech lead, I built the TypeScript backend with NestJS and worked in English with a remote team across Europe and North America.
+
+### Patents and awards
+
+I'm a named inventor on a method for evaluating the reliability of user reports. [US12137302B2](https://patents.google.com/patent/US12137302B2/en) · [KR102503049B1](https://patents.google.com/patent/KR102503049B1/en)
+
+I received awards at **6 hackathons**, with **4 first-place track finishes**.
+
+<details>
+<summary>See all 6 hackathons and projects</summary>
+
+| Result | Event and track | Project |
+| --- | --- | --- |
+| 1st | DAO Global Hackathon 2023 (Aragon), Most Creative Use of Aragon OSx | [0xKYC 1Vote](https://github.com/0xKYC/0xkyc-1vote-aragon-plugin) |
+| 1st | Aptos Seoul Hack 2023, Gaming | [AptoPlay](https://github.com/catze-labs/AptosSeoulHack2023-AptoPlay-info) |
+| 1st | Coinbase Hackathon: Buidl The Future, XDC Open Ideas | [R3plica](https://github.com/catze-labs/CoinbaseBuidlTheFuture-R3plica-info) |
+| 1st | Klaymakers22 Global Hackathon, NFT & Metaverse | [KUP](https://github.com/catze-labs/Klaymakers2022-KUP-info) |
+| 2nd | BNB Chain Innovation Hackathon Seoul | [R3plica](https://github.com/catze-labs/BNBChainInnovationHackathon-r3plica-info) |
+| Prizes | ETHGlobal Tokyo, Polygon Pool Prize and Scroll (Just Deploy) | [Jury DAO](https://github.com/catze-labs/jury-dao-info) |
+
+</details>
+
+## Stack
 
 <table>
   <tr>
@@ -105,6 +130,7 @@ Historical snapshot, October 21, 2026 (UTC): **7 merged PRs** across [oh-my-pi](
   <tr>
     <td><b>Observability & testing</b></td>
     <td><img alt="Grafana" src="https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white"> <img alt="Sentry" src="https://img.shields.io/badge/Sentry-362D59?style=flat-square&logo=sentry&logoColor=white"> <img alt="Vitest" src="https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white"> <img alt="Jest" src="https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white"><br>
+      <a href="https://langfuse.com/"><img alt="Langfuse" src="https://img.shields.io/badge/Langfuse-7C3AED?style=flat-square"></a>
       <img alt="OpenTelemetry" src="https://img.shields.io/badge/OpenTelemetry-425CC7?style=flat-square&logo=opentelemetry&logoColor=white"> <img alt="Datadog" src="https://img.shields.io/badge/Datadog-632CA6?style=flat-square&logo=datadog&logoColor=white"> <img alt="New Relic" src="https://img.shields.io/badge/New%20Relic-1CE783?style=flat-square&logo=newrelic&logoColor=white"> <img alt="PostHog" src="https://img.shields.io/badge/PostHog-F54E00?style=flat-square&logo=posthog&logoColor=white"> <img alt="Playwright" src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square"></td>
   </tr>
   <tr>
@@ -114,43 +140,10 @@ Historical snapshot, October 21, 2026 (UTC): **7 merged PRs** across [oh-my-pi](
   </tr>
 </table>
 
-<sub>Technologies I have used in production or shipped projects, per my CV and repositories.</sub>
+I use Langfuse to trace and evaluate Astra's consultation responses.
 
-### GitHub activity
+## Education
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=mg-mg-mg&theme=github-dark-blue&hide_border=true&date_format=M%20j%5B%2C%20Y%5D">
-    <img alt="GitHub contribution streak for mg-mg-mg" src="https://streak-stats.demolab.com?user=mg-mg-mg&theme=default&hide_border=true&date_format=M%20j%5B%2C%20Y%5D">
-  </picture>
-</p>
+- **Inha University** · B.S. in Computer Engineering, 2014–2021
+- **TU Chemnitz, Germany** · Computer Engineering exchange program, 2020–2021
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mg-mg-mg/mg-mg-mg/output/github-snake-dark.svg">
-  <img alt="Contribution graph eaten by a snake, regenerated daily by a GitHub Action" src="https://raw.githubusercontent.com/mg-mg-mg/mg-mg-mg/output/github-snake.svg" width="100%">
-</picture>
-
-<sub>Live activity cards, not dated evidence: the streak card (streak-stats.demolab.com) and the snake (regenerated daily by this repository’s GitHub Action) read GitHub’s public contribution calendar for this account, which counts private-repository work only as anonymous totals. Contribution totals and streaks are activity counts, not a productivity or delivery metric, and are separate from the dated merged-PR figures above. Upstream star counts are live from shields.io.</sub>
-
-### Hackathon awards
-
-| Result | Event | Track | |
-| :---: | --- | --- | --- |
-| 🥇 1st | DAO Global Hackathon 2023 (Aragon) | Most Creative Use of Aragon OSx | [Project](https://github.com/0xKYC/0xkyc-1vote-aragon-plugin) |
-| 🥇 1st | Aptos Seoul Hack 2023 | Gaming | [Project](https://github.com/catze-labs/AptosSeoulHack2023-AptoPlay-info) |
-| 🥇 1st | Coinbase Hackathon: Buidl The Future | XDC Open Ideas | [Project](https://github.com/catze-labs/CoinbaseBuidlTheFuture-R3plica-info) |
-| 🥇 1st | Klaymakers22 Global Hackathon | NFT & Metaverse | [Project](https://github.com/catze-labs/Klaymakers2022-KUP-info) |
-| 🥈 2nd | BNB Chain Innovation Hackathon Seoul | — | [Project](https://github.com/catze-labs/BNBChainInnovationHackathon-r3plica-info) |
-| 🏅 Prizes | ETHGlobal Tokyo | Polygon Pool Prize & Scroll (Just Deploy) | [Project](https://github.com/catze-labs/jury-dao-info) |
-
-### Patent
-
-Named inventor at **Hyperconnect** ([acquired by Match Group for $1.725B](https://ir.mtch.com/investor-relations/news-events/news-events/news-details/2021/Match-Group-Closes-Acquisition-of-Hyperconnect/default.aspx)) — *Report evaluation device and operation method thereof*, a learning-model-based method for evaluating the reliability of user reports.
-
-[![US12137302B2](https://img.shields.io/badge/US_patent-US12137302B2-0B5394?style=flat-square)](https://patents.google.com/patent/US12137302B2/en)
-[![KR102503049B1](https://img.shields.io/badge/KR_patent-KR102503049B1-C60C30?style=flat-square)](https://patents.google.com/patent/KR102503049B1/en)
-
-### Education
-
-- **B.S. in Computer Engineering**, Inha University (March 2014 – August 2021).
-- **Exchange Program in Computer Engineering**, TU Chemnitz, Germany (October 2020 – February 2021).
