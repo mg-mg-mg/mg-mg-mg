@@ -1,9 +1,4 @@
 <p align="center">
-  <a href="https://github.com/mg-mg-mg/ai-development-lessons"><img src="assets/badge-lessons.svg" width="191" height="34" alt="AI Development Lessons"></a>
-  <a href="https://triastra.ai"><img src="assets/badge-triastra.svg" width="126" height="34" alt="Visit TriAstra"></a>
-  <a href="https://www.linkedin.com/in/mg-chae/"><img src="assets/badge-linkedin.svg" width="92" height="34" alt="LinkedIn"></a>
-  <a href="mailto:coalsrbs7@gmail.com"><img src="assets/badge-email.svg" width="78" height="34" alt="Email"></a>
-
 
   <picture>
     <source media="(prefers-reduced-motion: no-preference) and (prefers-color-scheme: dark)" srcset="assets/profile-intro-dark.gif">
@@ -11,6 +6,13 @@
     <source media="(prefers-color-scheme: dark)" srcset="assets/profile-intro-dark.svg">
     <img src="assets/profile-intro-light.svg" alt="Mingyun Chae, TriAstra founder and senior full-stack engineer and tech lead. Based in Seoul; open to remote work and relocation. TriAstra: 2,400+ registrations as of December 2026. Azar: 540M+ cumulative product downloads as of February 2021." width="100%">
   </picture>
+  
+  <p align="center">
+    <a href="https://github.com/mg-mg-mg/ai-development-lessons"><img src="assets/badge-lessons.svg" width="191" height="34" alt="AI Development Lessons"></a>
+    <a href="https://triastra.ai"><img src="assets/badge-triastra.svg" width="126" height="34" alt="Visit TriAstra"></a>
+    <a href="https://www.linkedin.com/in/mg-chae/"><img src="assets/badge-linkedin.svg" width="92" height="34" alt="LinkedIn"></a>
+    <a href="mailto:coalsrbs7@gmail.com"><img src="assets/badge-email.svg" width="78" height="34" alt="Email"></a>
+  </p>
   
   <p align="center">
     <a href="https://github.com/mg-mg-mg#js-contribution-activity"><img src="assets/github-activity.svg" width="620" alt="View the GitHub contribution graph. Snapshot through November 30, 2026: 30,793 total contributions and a 103-day longest streak."></a>
