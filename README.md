@@ -16,18 +16,11 @@
 
 TriAstra compares independently calculated Western, Vedic, and Korean Saju charts. Astra, its AI adviser, answers questions using the charts saved in each user's profile.
 
-The first **2,000 users** signed up without paid marketing.
+The first **2,000 users** signed up from 100+ countries without paid marketing.
 
 **Built solo:** Rust for the chart engine and backend, TypeScript for the web app and interactive charts, and Flutter for the iOS and Android apps. The mobile apps are not currently available.
 
 [Open the web app](https://app.triastra.ai/home) · [Use TriAstra in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_699eac35bfd481919778eb627e41f5e1?q=triastra)
-
-<details>
-<summary>Supported languages</summary>
-
-English, Korean, Japanese, Hindi, Spanish, French, and German.
-
-</details>
 
 ## AI Development Lessons
 
