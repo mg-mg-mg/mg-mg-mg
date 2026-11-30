@@ -2,31 +2,28 @@
   <source media="(prefers-reduced-motion: no-preference) and (prefers-color-scheme: dark)" srcset="assets/profile-intro-dark.gif">
   <source media="(prefers-reduced-motion: no-preference) and (prefers-color-scheme: light)" srcset="assets/profile-intro-light.gif">
   <source media="(prefers-color-scheme: dark)" srcset="assets/profile-intro-dark.svg">
-  <img src="assets/profile-intro-light.svg" alt="Portrait of Mingyun Chae" width="100%">
+  <img src="assets/profile-intro-light.svg" alt="Mingyun Chae, TriAstra founder and senior full-stack engineer and tech lead. Based in Seoul; open to remote work and relocation. TriAstra: 2,400+ registrations as of December 2026. Azar: 540M+ cumulative product downloads as of February 2021." width="100%">
 </picture>
 
-# Mingyun Chae
-
-Senior full-stack engineer and tech lead based in Seoul, South Korea. I build and run TriAstra as a solo developer and contribute fixes to the tools I use. Open to remote work and relocation.
-
-<a href="https://github.com/mg-mg-mg/ai-development-lessons"><img src="assets/badge-lessons.svg" width="191" height="34" alt="AI Development Lessons"></a>
-<a href="https://triastra.ai"><img src="assets/badge-triastra.svg" width="126" height="34" alt="Visit TriAstra"></a>
-<a href="https://www.linkedin.com/in/mg-chae/"><img src="assets/badge-linkedin.svg" width="92" height="34" alt="LinkedIn"></a>
-
-[Email](mailto:coalsrbs7@gmail.com) · [Open-source fixes](#selected-open-source-fixes) · [Experience](#engineering-leadership-and-recognition)
+<p align="center">
+  <a href="https://github.com/mg-mg-mg/ai-development-lessons"><img src="assets/badge-lessons.svg" width="191" height="34" alt="AI Development Lessons"></a>
+  <a href="https://triastra.ai"><img src="assets/badge-triastra.svg" width="126" height="34" alt="Visit TriAstra"></a>
+  <a href="https://www.linkedin.com/in/mg-chae/"><img src="assets/badge-linkedin.svg" width="92" height="34" alt="LinkedIn"></a>
+  <a href="mailto:coalsrbs7@gmail.com"><img src="assets/badge-email.svg" width="78" height="34" alt="Email"></a>
+</p>
 
 ## TriAstra
 
 TriAstra compares independently calculated Western, Vedic, and Korean Saju charts. Astra, its AI adviser, answers questions using the charts saved in each user's profile.
 
-**2,400+ registered users** as of December 2026. The first 2,000 signed up without paid marketing.
+The first **2,000 users** signed up without paid marketing.
 
 **Built solo:** Rust for the chart engine and backend, TypeScript for the web app and interactive charts, and Flutter for the iOS and Android apps. The mobile apps are not currently available.
 
 [Open the web app](https://app.triastra.ai/home) · [Use TriAstra in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_699eac35bfd481919778eb627e41f5e1?q=triastra)
 
 <details>
-<summary>7 supported languages</summary>
+<summary>Supported languages</summary>
 
 English, Korean, Japanese, Hindi, Spanish, French, and German.
 
@@ -34,7 +31,7 @@ English, Korean, Japanese, Hindi, Spanish, French, and German.
 
 ## AI Development Lessons
 
-I wrote [AI Development Lessons](https://github.com/mg-mg-mg/ai-development-lessons) for developers who use coding agents. It explains how I scope tasks, check changes, and verify a deployment.
+My field guide for developers shipping software with coding agents.
 
 **Start with:** [Define a task](https://github.com/mg-mg-mg/ai-development-lessons/blob/HEAD/docs/issues-and-delivery.md) · [Verify a change](https://github.com/mg-mg-mg/ai-development-lessons/blob/HEAD/docs/verification-and-review.md) · [Operate and recover](https://github.com/mg-mg-mg/ai-development-lessons/blob/HEAD/docs/reliability-and-operations.md)
 
@@ -47,7 +44,7 @@ I wrote [AI Development Lessons](https://github.com/mg-mg-mg/ai-development-less
 
 ## Selected open-source fixes
 
-![Merged](assets/badge-merged.svg) All four changes below were merged upstream.
+![Merged upstream](assets/badge-merged.svg)
 
 - **OpenTelemetry Rust** · [PR #3791](https://github.com/open-telemetry/opentelemetry-rust/pull/3791)  
   A flush keeps the first export error and still processes the remaining batches.
@@ -68,7 +65,7 @@ I wrote [AI Development Lessons](https://github.com/mg-mg-mg/ai-development-less
 
 ### Products and teams
 
-- **Hyperconnect / Azar:** I led a backend unit and built reporting and moderation tools. Azar had **540M+ cumulative downloads** as of February 2021.
+- **Hyperconnect / Azar:** I led a backend unit and built reporting and moderation tools.
 - **NBT / Adrun:** I led development of the ad platform, which handled **30M+ requests per day**.
 - **Sports platform:** I co-founded the company, led **15+ engineers**, built most of the backend, and owned architecture and deployment infrastructure.
 - **Blockchain gaming:** I led engineering on a **13-person team** and built the TypeScript backend with NestJS.
@@ -78,10 +75,8 @@ I wrote [AI Development Lessons](https://github.com/mg-mg-mg/ai-development-less
 
 I'm a named inventor on a method for evaluating the reliability of user reports. [US12137302B2](https://patents.google.com/patent/US12137302B2/en) · [KR102503049B1](https://patents.google.com/patent/KR102503049B1/en)
 
-I received awards at **6 hackathons**, with **4 first-place track finishes**.
-
 <details>
-<summary>See all 6 hackathons and projects</summary>
+<summary>Awards at 6 hackathons, including 4 first-place track finishes</summary>
 
 | Result | Event and track | Project |
 | --- | --- | --- |
@@ -139,8 +134,6 @@ I received awards at **6 hackathons**, with **4 first-place track finishes**.
       <img alt="Ethereum" src="https://img.shields.io/badge/Ethereum-3C3C3D?style=flat-square&logo=ethereum&logoColor=white"> <img alt="Solana" src="https://img.shields.io/badge/Solana-9945FF?style=flat-square&logo=solana&logoColor=white"></td>
   </tr>
 </table>
-
-I use Langfuse to trace and evaluate Astra's consultation responses.
 
 ## Education
 

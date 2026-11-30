@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="78" height="34" viewBox="0 0 78 34">
+<rect x=".5" y=".5" width="77" height="33" rx="7" fill="#354665" stroke="#7484ad"/>
+<text x="12" y="22" fill="#ffffff" font-family="system-ui,sans-serif" font-size="12.5" font-weight="600">Email</text>
+<g fill="none" stroke="#ffffff" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"><rect x="51" y="12" width="14" height="10" rx="1.5"/><path d="m51.5 13 6.5 5 6.5-5"/></g>
+</svg>
