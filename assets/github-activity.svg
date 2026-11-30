@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="126" viewBox="0 0 620 126" role="img" aria-labelledby="title description">
+  <title id="title">GitHub activity snapshot</title>
+  <desc id="description">30,793 total contributions and a 103-day longest streak, snapshot through November 30, 2026.</desc>
+  <style>
+    :root{--paper:#f4f7ff;--ink:#121f38;--muted:#445573;--line:#c7d4e9;--accent:#163993}
+    @media(prefers-color-scheme:dark){:root{--paper:#121d37;--ink:#f2f5ff;--muted:#becbe3;--line:#435579;--accent:#c0d2ff}}
+    text{font-family:system-ui,sans-serif}
+  </style>
+  <rect x=".5" y=".5" width="619" height="125" rx="14" fill="var(--paper)" stroke="var(--line)"/>
+  <path d="M310 21v64" stroke="var(--line)"/>
+  <g fill="var(--accent)" font-size="35" font-weight="750"><text x="28" y="53">30,793</text><text x="337" y="53">103 days</text></g>
+  <g fill="var(--ink)" font-size="16" font-weight="600"><text x="28" y="77">Total contributions</text><text x="337" y="77">Longest streak</text></g>
+  <text x="28" y="106" fill="var(--muted)" font-size="14">Snapshot through November 30, 2026</text>
+</svg>

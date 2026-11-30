@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="66" height="20" viewBox="0 0 66 20">
+  <rect width="66" height="20" rx="5" fill="#374785"/>
+  <path d="M8 10l2.5 2.5 4.5-5" fill="none" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="20" y="14" fill="#fff" font-family="system-ui,sans-serif" font-size="10.5" font-weight="650">Merged</text>
+</svg>
