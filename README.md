@@ -15,7 +15,7 @@
   </p>
   
   <p align="center">
-    <a href="https://github.com/mg-mg-mg#js-contribution-activity"><img src="assets/github-activity.svg" width="620" alt="View the GitHub contribution graph. Snapshot through November 30, 2026: 30,793 total contributions and a 103-day longest streak."></a>
+    <a href="https://github.com/mg-mg-mg#js-contribution-activity"><picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=mg-mg-mg&amp;theme=github-dark-blue&amp;hide_border=true&amp;date_format=M%20j%5B%2C%20Y%5D"><img src="https://streak-stats.demolab.com?user=mg-mg-mg&amp;theme=default&amp;hide_border=true&amp;date_format=M%20j%5B%2C%20Y%5D" width="620" alt="GitHub activity: total contributions and longest streak"></picture></a>
   </p>
 
 </p>
