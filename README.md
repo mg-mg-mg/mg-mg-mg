@@ -4,7 +4,7 @@
     <source media="(prefers-reduced-motion: no-preference) and (prefers-color-scheme: dark)" srcset="assets/profile-intro-dark.gif">
     <source media="(prefers-reduced-motion: no-preference) and (prefers-color-scheme: light)" srcset="assets/profile-intro-light.gif">
     <source media="(prefers-color-scheme: dark)" srcset="assets/profile-intro-dark.svg">
-    <img src="assets/profile-intro-light.svg" alt="Mingyun Chae, TriAstra founder and senior full-stack engineer and tech lead. Based in Seoul; open to remote work and relocation. TriAstra: 2,400+ registrations as of December 2026. Azar: 540M+ cumulative product downloads as of February 2021." width="100%">
+    <img src="assets/profile-intro-light.svg" alt="Mingyun Chae, TriAstra founder and senior full-stack engineer and tech lead. Based in Seoul; open to remote work and relocation. TriAstra: 2,500+ registrations as of December 2026. Azar: 540M+ cumulative product downloads as of February 2021." width="100%">
   </picture>
   
   <p align="center">
@@ -24,7 +24,7 @@
 
 TriAstra compares independently calculated Western, Vedic, and Korean Saju charts. Astra, its AI adviser, answers questions using the charts saved in each user's profile.
 
-The first **2,000 users** signed up from 100+ countries without paid marketing.
+TriAstra reached **2,500+ sign-ups** without paid marketing. Its first 2,000 users signed up from 100+ countries.
 
 **Built solo:** Rust for the chart engine and backend, TypeScript for the web app and interactive charts, and Flutter for the iOS and Android apps. The mobile apps are not currently available.
 
